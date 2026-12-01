@@ -1,3 +1,5 @@
+<!--
+
 <img src="assets/kali-desktop.svg" alt="Full Kali Linux wallpaper with an experience terminal overlay" width="100%">
 
 ## `sam@kali: ~/experience`
@@ -17,3 +19,4 @@
 ```
 
 <!-- Replace the editable entries above with your own experience and achievements. -->
+-->
