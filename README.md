@@ -1,18 +1,19 @@
- <!--
+<img src="assets/kali-desktop.svg" alt="Full Kali Linux wallpaper with an experience terminal overlay" width="100%">
 
-<pre>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A14,100:00BFFF&height=250&section=header&animation=twinkling" width="100%"/>
-<div align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWI4YW45enI5YWoyOGRzcXhneHZnczhiMzV5bncwM2JxNTh6andncCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/78XCFBGOlS6keY1Bil/giphy.gif" width="80%"/>
-</div>
+## `sam@kali: ~/experience`
 
-<img src="https://github.com/SamNahutdo/SamNahutdo/blob/output/github-contribution-grid-snake-dark.svg" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,100:007ACC&height=200&section=footer" width="100%"/>
-</pre>
+```text
+┌──(sam㉿kali)-[~/experience]
+└─$ cat achievements.txt
 
-</div>
+[+] Cybersecurity Projects — add your projects here
+[+] CTF Competitions — add events, teams, or results here
+[+] Hackathons — add your participation and highlights here
+[+] Security Labs — add labs, write-ups, or research here
+[+] Development Projects — add your featured work here
 
+┌──(sam㉿kali)-[~/experience]
+└─$ _
+```
 
-  -->
-
-Wla koy nahibal an
+<!-- Replace the editable entries above with your own experience and achievements. -->
