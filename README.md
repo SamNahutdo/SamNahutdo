@@ -16,7 +16,11 @@
 
 ┌──(sam㉿kali)-[~/experience]
 └─$ _
+
+naa koy idea kay coding ko nga video e butang nako
 ```
 
 <!-- Replace the editable entries above with your own experience and achievements. -->
+
+
 -->
