@@ -25,5 +25,5 @@ naa koy idea kay coding ko nga video e butang nako
 `I love playing Baseball`
 <p align="center">
   
-  <img src="https://cdn.dribbble.com/userupload/21224551/file/original-ed0c16e69767df388a2e4bf20f6bbf43.gif" width="600" />
+  <img src="https://cdn.dribbble.com/userupload/21224551/file/original-ed0c16e69767df388a2e4bf20f6bbf43.gif" width="1000" />
 </p>
