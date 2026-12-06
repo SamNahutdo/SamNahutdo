@@ -20,7 +20,10 @@
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/Readme_sam.png"
        width="1000"
-       style="display:block; margin:0; padding:0;" /><img src="assets/Readme_sam%20(2).png"
-       width="1000"
        style="display:block; margin:0; padding:0;" />
+  <!-- Hidden terminal section
+       <img src="assets/Readme_sam%20(2).png"
+       width="1000"
+       style="display:block; margin:0; padding:0;" /> 
+  -->
 </p>
