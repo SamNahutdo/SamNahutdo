@@ -1,4 +1,4 @@
-<!-- Hidden terminal section
+<!--
 <img src="assets/kali-desktop.svg" alt="Full Kali Linux wallpaper with an experience terminal overlay" width="100%">
 
 ## `sam@kali: ~/experience`
@@ -17,13 +17,16 @@
 └─$ _
 ```
 -->
+
 <p align="center" style="margin:0; padding:0;">
-  <img src="assets/Readme_sam.png"
+  <img src="assets/readme_sam_final.png"
        width="1000"
        style="display:block; margin:0; padding:0;" />
-  <!-- Hidden terminal section
-       <img src="assets/Readme_sam%20(2).png"
+       <!--
+       <img src="aassets/Readme_sam (2).png"
        width="1000"
-       style="display:block; margin:0; padding:0;" /> 
-  -->
+       style="display:block; margin:0; padding:0;" />
+       -->
 </p>
+
+<!-- Replace the editable entries above with your own experience and achievements. -->
