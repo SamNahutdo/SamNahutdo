@@ -19,8 +19,5 @@
 -->
 
 <p align="center">
-  <img src="assets/sam-nahutdo-github-banner-gray.gif" width="1000" />
-  <img src="assets/Pixel Hands_ Project_EXE Loop.gif" width="1000" />
-  <img src="https://cdn.dribbble.com/userupload/21224551/file/original-ed0c16e69767df388a2e4bf20f6bbf43.gif" width="1000" />
-  
+  <img src="assets/Readme_sam.png" width="1000" />
 </p>
