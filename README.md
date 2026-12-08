@@ -17,11 +17,12 @@
 └─$ _
 ```
 -->
-
+<!--
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/taena-ang-sakit.png"
        width="1000"
        style="display:block; margin:0; padding:0;" />
+  -->
    <!--
        <img src="aassets/readme_sam_final.png"
        width="1000"
@@ -33,5 +34,6 @@
        style="display:block; margin:0; padding:0;" />
     -->
 </p>
+
 
 <!-- Replace the editable entries above with your own experience and achievements. -->
