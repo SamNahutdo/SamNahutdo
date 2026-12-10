@@ -44,13 +44,13 @@ Replace the editable entries above with your own experience and achievements.
 
 <div align="center">
 
-<img src="assets/kali_experience_terminal.gif" width="1000" style="display:block; margin:0; padding:0;" />
+<img src="assets/final_ctf.gif" width="1000" style="display:block; margin:0; padding:0;" />
 
 <!--
 | Event | Division | Result |
 | :--- | :---: | :--- |
 | **OWASP Cebu 2025** | Solo | **Top 7 / 108** |
-| **Hack4Gov5 2026** | Team / Solo | **Team 8 / 15** · Solo Top 7 / 60 |
+| **Hack4Gov5 2026** | Team Falcon Devs / Solo | **Team 8 / 15** · Solo Top 7 / 60 |
 | **Hack.LU CTF 2024** | Solo | **Top 150 / 300** |
 | **Raijin CTF 2026** | Team Falcon Devs | **31 / 116** |
 | **TUCTF 2026** | Team sudo apt | **97 / 756** |
