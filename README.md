@@ -44,17 +44,8 @@ Replace the editable entries above with your own experience and achievements.
 
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/tinoud_siga2.gif" width="1000" style="display:block; margin:0; padding:0;" />
-</p>
-
-<p align="center" style="margin:0; padding:0;">
-<img src="assets/kali_CTF.png" width="1000" style="display:block; margin:0; padding:0;" />
-</p>
-
-<p align="center" style="margin:0; padding:0;">
-<img src="assets/final_exp.png" width="1000" style="display:block; margin:0; padding:0;" />
-</p>
-
-<p align="center" style="margin:0; padding:0;">
+  <img src="assets/kali_CTF.png" width="1000" style="display:block; margin:0; padding:0;" />
+  <img src="assets/final_exp.png" width="1000" style="display:block; margin:0; padding:0;" />
   <img src="assets/tinoud_siga2.gif" width="1000" style="display:block; margin:0; padding:0;" />
 </p>
 
