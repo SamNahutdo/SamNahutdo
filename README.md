@@ -42,35 +42,52 @@ Replace the editable entries above with your own experience and achievements.
   <img src="assets/tinoud_siga2.gif" width="1000" style="display:block; margin:0; padding:0;" />
 </p>
 
-### **CTF**
+<div align="center">
 
-- Hack.LU CTF 2024 – Solo Top 150/300
-- B10sCTF 2024 – Solo Top 244/560
-- OWASP Cebu 2025 – Solo Top 7/108
-- V1T CTF 2025 – Team itsInYou 230/1237
-- Hack4Gov5 2026 – Team Falcon Devs 8/15, Solo Top 7/60
-- Raijin CTF 2026 – Team Falcon Devs 31/116
-- B10sCTF 2026 – Solo 130/766
-- TUCTF 2026 – Team sudo apt 97/756
-- niteCTF 2026 - Team Falcon Devs - No rankings yet
-- ASEAN StartQuest CTF Japan 2026 – No ranking yet
+## 🧭 Experience
 
-### **STARTUP**
+*Competitive cybersecurity, entrepreneurship, and software development milestones*
 
-- Startup Weekend Bohol 2025
-- Startup Weekend Bohol 2026 Women Edition
+</div>
 
-### **HACKATHON**
+### 🏴‍☠️ Capture the Flag
 
-- Styva.dev 2024
-- AI.deas 2025 - Unselected Teams
-- ERNIE AI Challenge 2026
+| Event | Division | Result |
+| :--- | :---: | :--- |
+| **OWASP Cebu 2025** | Solo | 🥇 **Top 7 / 108** |
+| **Hack4Gov5 2026** | Team / Solo | **Team 8 / 15** · Solo Top 7 / 60 |
+| **Hack.LU CTF 2024** | Solo | **Top 150 / 300** |
+| **Raijin CTF 2026** | Team Falcon Devs | **31 / 116** |
+| **TUCTF 2026** | Team sudo apt | **97 / 756** |
+| **B10sCTF 2026** | Solo | **130 / 766** |
+| **V1T CTF 2025** | Team itsInYou | **230 / 1237** |
+| **B10sCTF 2024** | Solo | **244 / 560** |
+| **niteCTF 2026** | Team Falcon Devs | Ranking pending |
+| **ASEAN StartQuest CTF Japan 2026** | Team | Ranking pending |
 
-### **PROGRAMMING CONTEST**
-
-- LeetCode
-- Academic Contest C Language 2026
-- Intercollegiate Programming Contest 2026
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🚀 Startup</h3>
+      <strong>Startup Weekend Bohol 2025</strong><br>
+      <strong>Startup Weekend Bohol 2026</strong><br>
+      Women Edition
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>💡 Hackathon</h3>
+      <strong>Styva.dev 2024</strong><br>
+      <strong>AI.deas 2025</strong><br>
+      Unselected Teams<br>
+      <strong>ERNIE AI Challenge 2026</strong>
+    </td>
+    <td width="34%" align="center" valign="top">
+      <h3>🧩 Programming Contest</h3>
+      <strong>LeetCode</strong><br>
+      <strong>Academic Contest C Language 2026</strong><br>
+      <strong>Intercollegiate Programming Contest 2026</strong>
+    </td>
+  </tr>
+</table>
 
 
 
