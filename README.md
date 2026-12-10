@@ -45,7 +45,8 @@ Replace the editable entries above with your own experience and achievements.
 <div align="center">
 
 <img src="assets/ctf.gif" width="1000" style="display:block; margin:0; padding:0;" />
-
+<img src="assets/kali_ctf_results_animated.gif" width="1000" style="display:block; margin:0; padding:0;" />
+<!--
 | Event | Division | Result |
 | :--- | :---: | :--- |
 | **OWASP Cebu 2025** | Solo | 🥇 **Top 7 / 108** |
@@ -58,7 +59,7 @@ Replace the editable entries above with your own experience and achievements.
 | **B10sCTF 2024** | Solo | **244 / 560** |
 | **niteCTF 2026** | Team Falcon Devs | Ranking pending |
 | **ASEAN StartQuest CTF Japan 2026** | Team | Ranking pending |
-
+-->
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
