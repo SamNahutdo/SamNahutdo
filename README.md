@@ -44,12 +44,12 @@ Replace the editable entries above with your own experience and achievements.
 
 <div align="center">
 
-<img src="assets/ctf.gif" width="1000" style="display:block; margin:0; padding:0;" />
+<img src="assets/kali_experience_terminal.gif" width="1000" style="display:block; margin:0; padding:0;" />
 
 <!--
 | Event | Division | Result |
 | :--- | :---: | :--- |
-| **OWASP Cebu 2025** | Solo | 🥇 **Top 7 / 108** |
+| **OWASP Cebu 2025** | Solo | **Top 7 / 108** |
 | **Hack4Gov5 2026** | Team / Solo | **Team 8 / 15** · Solo Top 7 / 60 |
 | **Hack.LU CTF 2024** | Solo | **Top 150 / 300** |
 | **Raijin CTF 2026** | Team Falcon Devs | **31 / 116** |
@@ -59,31 +59,30 @@ Replace the editable entries above with your own experience and achievements.
 | **B10sCTF 2024** | Solo | **244 / 560** |
 | **niteCTF 2026** | Team Falcon Devs | Ranking pending |
 | **ASEAN StartQuest CTF Japan 2026** | Team | Ranking pending |
--->
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🚀 Startup</h3>
-      <strong>Startup Weekend Bohol 2025</strong><br>
-      <strong>Startup Weekend Bohol 2026</strong><br>
-      Women Edition
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>💡 Hackathon</h3>
-      <strong>Styva.dev 2024</strong><br>
-      <strong>AI.deas 2025</strong><br>
-      Unselected Teams<br>
-      <strong>ERNIE AI Challenge 2026</strong>
-    </td>
-    <td width="34%" align="center" valign="top">
-      <h3>🧩 Programming Contest</h3>
-      <strong>LeetCode</strong><br>
-      <strong>Academic Contest C Language 2026</strong><br>
-      <strong>Intercollegiate Programming Contest 2026</strong>
-    </td>
-  </tr>
-</table>
 
+### Startup
+
+| Event | Year |
+| :--- | :---: |
+| **Startup Weekend Bohol** | 2025 |
+| **Startup Weekend Bohol — Women Edition** | 2026 |
+
+### Hackathon
+
+| Event | Year | Result |
+| :--- | :---: | :--- |
+| **Styva.dev** | 2024 | Participant |
+| **AI.deas** | 2025 | Unselected Teams |
+| **ERNIE AI Challenge** | 2026 | Participant |
+
+### Programming Contest
+
+| Contest | Year |
+| :--- | :---: |
+| **LeetCode** | — |
+| **Academic Contest C Language** | 2026 |
+| **Intercollegiate Programming Contest** | 2026 |
+-->
 
 
 <p align="center" style="margin:0; padding:0;">
