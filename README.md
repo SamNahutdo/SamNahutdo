@@ -50,7 +50,7 @@ Replace the editable entries above with your own experience and achievements.
 - Hack4Gov5 2026 – Team Falcon Devs 8/15, Solo Top 7/60
 - Raijin CTF 2026 – Team Falcon Devs 31/116
 - B10sCTF 2026 – Solo 130/766
-- TUCTF 2026 – Team Sudo APT 97/756
+- TUCTF 2026 – Team sudo apt 97/756
 - niteCTF 2026 - Team Falcon Devs - No rankings yet
 - ASEAN StartQuest CTF Japan 2026 – No ranking yet
 
