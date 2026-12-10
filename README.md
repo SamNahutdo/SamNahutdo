@@ -62,7 +62,6 @@ Replace the editable entries above with your own experience and achievements.
 ### **HACKATHON**
 
 - Styva.dev 2024
-- AmpuCode Hackathon 2025
 - AI.deas 2025 - Unselected Teams
 - ERNIE AI Challenge 2026
 
@@ -71,7 +70,9 @@ Replace the editable entries above with your own experience and achievements.
 - LeetCode
 - Academic Contest C Language 2026
 - Intercollegiate Programming Contest 2026
-- 
+
+
+
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/sakitmean.gif" width="1000" style="display:block; margin:0; padding:0;" />
   "Even though I have a lot of experience, I've never been a champion."
