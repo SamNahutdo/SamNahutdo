@@ -41,9 +41,6 @@ Replace the editable entries above with your own experience and achievements.
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
 
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/tinoud_siga2.gif" width="1000" style="display:block; margin:0; padding:0;" />
@@ -100,9 +97,6 @@ Replace the editable entries above with your own experience and achievements.
 | **Intercollegiate Programming Contest** | 2026 |
 -->
 
-<br>
-<br>
-<br>
 <br>
 <br>
 <br>
