@@ -33,3 +33,41 @@
 
 Replace the editable entries above with your own experience and achievements.
 -->
+
+<p align="center" style="margin:0; padding:0;">
+  <img src="assets/jailoy.gif" width="1000" style="display:block; margin:0; padding:0;" />
+
+    <img src="assets/sakitmean.gif" width="1000" style="display:block; margin:0; padding:0;" />
+</p>
+
+# **MY EXPERIENCE SO FAR**
+
+### **CTF**
+
+- Hack.LU CTF 2024 – Solo Top 150/300
+- B10sCTF 2024 – Solo Top 244/560
+- OWASP Cebu 2025 – Solo Top 7/108
+- V1T CTF 2025 – Team itsInYou 230/1237
+- Hack4Gov5 2026 – Team Falcon Devs 8/15, Solo Top 7/60
+- Raijin CTF 2026 – Team Falcon Devs 25/109
+- B10sCTF 2026 – Solo 544/1000
+- TUCTF 2026 – Team Sudo APT 120/650
+- ASEAN StartQuest CTF Japan 2026 – WAPAY Ranking
+
+### **STARTUP**
+
+- Startup Weekend Bohol 2025
+- Startup Weekend Bohol 2026 Women Edition
+
+### **HACKATHON**
+
+- Styva.dev 2024
+- AmpuCode Hackathon 2025
+- ERNIE AI Challenge 2026
+
+### **PROGRAMMING CONTEST**
+
+- LeetCode
+- Academic Contest C Language 2026
+- Intercollegiate Programming Contest 2026
+
