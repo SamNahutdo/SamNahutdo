@@ -37,14 +37,17 @@ Replace the editable entries above with your own experience and achievements.
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/jailoy.gif" width="1000" style="display:block; margin:0; padding:0;" />
 </p>
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/tinoud_siga2.gif" width="1000" style="display:block; margin:0; padding:0;" />
 </p>
 
+<p align="center" style="margin:0; padding:0;">
+<img src="assets/final_ctf.gif" width="1000" style="display:block; margin:0; padding:0;" />
+</p>
+
 <div align="center">
 
-<img src="assets/final_ctf.gif" width="1000" style="display:block; margin:0; padding:0;" />
 
 <!--
 | Event | Division | Result |
@@ -84,7 +87,7 @@ Replace the editable entries above with your own experience and achievements.
 | **Intercollegiate Programming Contest** | 2026 |
 -->
 
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/sakitmean.gif" width="1000" style="display:block; margin:0; padding:0;" />
   "Despite all my experience, I've never won a championship."
