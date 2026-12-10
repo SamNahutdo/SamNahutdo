@@ -45,7 +45,7 @@ Replace the editable entries above with your own experience and achievements.
 <div align="center">
 
 <img src="assets/ctf.gif" width="1000" style="display:block; margin:0; padding:0;" />
-<img src="assets/kali_ctf_results_animated.gif" width="1000" style="display:block; margin:0; padding:0;" />
+
 <!--
 | Event | Division | Result |
 | :--- | :---: | :--- |
