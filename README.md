@@ -36,9 +36,8 @@ Replace the editable entries above with your own experience and achievements.
 
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/jailoy.gif" width="1000" style="display:block; margin:0; padding:0;" />
-
-  <img src="assets/sakitmean.gif" width="1000" style="display:block; margin:0; padding:0;" />
 </p>
+
 
 # **MY EXPERIENCE SO FAR**
 
@@ -50,9 +49,9 @@ Replace the editable entries above with your own experience and achievements.
 - V1T CTF 2025 – Team itsInYou 230/1237
 - Hack4Gov5 2026 – Team Falcon Devs 8/15, Solo Top 7/60
 - Raijin CTF 2026 – Team Falcon Devs 25/109
-- B10sCTF 2026 – Solo 544/1000
-- TUCTF 2026 – Team Sudo APT 120/650
-- ASEAN StartQuest CTF Japan 2026 – WAPAY Ranking
+- B10sCTF 2026 – Solo 130/766
+- TUCTF 2026 – Team Sudo APT 97/756
+- ASEAN StartQuest CTF Japan 2026 – No ranking yet
 
 ### **STARTUP**
 
@@ -70,4 +69,8 @@ Replace the editable entries above with your own experience and achievements.
 - LeetCode
 - Academic Contest C Language 2026
 - Intercollegiate Programming Contest 2026
-
+- 
+<p align="center" style="margin:0; padding:0;">
+  <img src="assets/sakitmean.gif" width="1000" style="display:block; margin:0; padding:0;" />
+  "Even if i have a lot of experience, I never been champion
+</p>
