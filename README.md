@@ -38,8 +38,9 @@ Replace the editable entries above with your own experience and achievements.
   <img src="assets/jailoy.gif" width="1000" style="display:block; margin:0; padding:0;" />
 </p>
 
-
-# **MY EXPERIENCE SO FAR**
+<p align="center" style="margin:0; padding:0;">
+  <img src="assets/tinoud_siga2.gif" width="1000" style="display:block; margin:0; padding:0;" />
+</p>
 
 ### **CTF**
 
