@@ -44,13 +44,7 @@ Replace the editable entries above with your own experience and achievements.
 
 <div align="center">
 
-## 🧭 Experience
-
-*Competitive cybersecurity, entrepreneurship, and software development milestones*
-
-</div>
-
-### 🏴‍☠️ Capture the Flag
+<img src="assets/ctf.gif" width="1000" style="display:block; margin:0; padding:0;" />
 
 | Event | Division | Result |
 | :--- | :---: | :--- |
