@@ -75,5 +75,5 @@ Replace the editable entries above with your own experience and achievements.
 
 <p align="center" style="margin:0; padding:0;">
   <img src="assets/sakitmean.gif" width="1000" style="display:block; margin:0; padding:0;" />
-  "Even though I have a lot of experience, I've never been a champion."
+  "Despite all my experience, I've never won a championship."
 </p>
