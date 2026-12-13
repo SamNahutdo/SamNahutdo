@@ -87,7 +87,9 @@ Replace the editable entries above with your own experience and achievements.
 | **Academic Contest C Language** | 2026 |
 | **Intercollegiate Programming Contest** | 2026 |
 -->
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=20" />
+</p>
 <br>
 <br>
 <br>
