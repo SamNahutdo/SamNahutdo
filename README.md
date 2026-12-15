@@ -2,7 +2,7 @@
 <img src="assets/kali-desktop.svg" alt="Full Kali Linux wallpaper with an experience terminal overlay" width="100%">
 
 ## `sam@kali: ~/experience`
-
+d
 <pre>
 ┌──(sam㉿kali)-[~/experience]
 └─$ cat achievements.txt
