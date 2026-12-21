@@ -92,5 +92,5 @@ Replace the editable entries above with your own experience and achievements.
   <br>
   <br>
   <br>
-  "I feel like I haven't achieved success yet."
+  "It feels like I haven't achieved success yet."
 </p>
